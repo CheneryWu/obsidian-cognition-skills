@@ -1,0 +1,20 @@
+{
+  "types": {
+    "aliases": "aliases",
+    "cssclasses": "multitext",
+    "tags": "tags",
+    "type": "text",
+    "status": "text",
+    "updated": "date",
+    "sources": "multitext",
+    "domain": "text",
+    "replaces": "text",
+    "title": "text",
+    "author": "text",
+    "source_system": "text",
+    "source_date": "date",
+    "imported": "date",
+    "processed_date": "date",
+    "source_url": "text"
+  }
+}

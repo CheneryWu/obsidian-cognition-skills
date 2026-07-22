@@ -1,0 +1,37 @@
+{
+  "collapse-filter": false,
+  "search": "file:\"认知地图\" OR path:\"00-领域入口/认知框架\" OR path:\"10-当前认知\" OR path:\"30-待验证\" OR path:\"99-归档/历史认知\"",
+  "showTags": false,
+  "showAttachments": false,
+  "hideUnresolved": false,
+  "showOrphans": true,
+  "collapse-color-groups": true,
+  "colorGroups": [
+    {
+      "query": "file:\"认知地图\"",
+      "color": {
+        "a": 1,
+        "rgb": 14251782
+      }
+    },
+    {
+      "query": "path:\"00-领域入口/认知框架\"",
+      "color": {
+        "a": 1,
+        "rgb": 2450411
+      }
+    }
+  ],
+  "collapse-display": true,
+  "showArrow": false,
+  "textFadeMultiplier": 0,
+  "nodeSizeMultiplier": 1.5,
+  "lineSizeMultiplier": 1,
+  "collapse-forces": true,
+  "centerStrength": 0.518713248970312,
+  "repelStrength": 10,
+  "linkStrength": 1,
+  "linkDistance": 300,
+  "scale": 1.4019828977760957,
+  "close": true
+}

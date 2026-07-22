@@ -1,0 +1,4 @@
+interface:
+  display_name: "认知主动回忆"
+  short_description: "跨对话复习当前认知、保持一致评分并回写掌握度总控进度"
+  default_prompt: "使用 $obsidian-cognition-mastery 继续我的认知复习，并把每道题的结果回写到总控表。"

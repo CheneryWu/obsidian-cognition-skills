@@ -1,0 +1,35 @@
+filters:
+  and:
+    - type == "source"
+properties:
+  file.name:
+    displayName: 来源
+  source_system:
+    displayName: 来源系统
+  source_date:
+    displayName: 来源日期
+  imported:
+    displayName: 导入日期
+  processed_date:
+    displayName: 处理日期
+views:
+  - type: table
+    name: 待处理来源
+    filters:
+      and:
+        - file.inFolder("20-资料来源")
+    order:
+      - file.name
+      - source_system
+      - source_date
+      - imported
+  - type: table
+    name: 已归档来源
+    filters:
+      and:
+        - file.inFolder("99-归档/已处理来源")
+    order:
+      - file.name
+      - source_system
+      - source_date
+      - processed_date

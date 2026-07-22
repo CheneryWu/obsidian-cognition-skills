@@ -1,0 +1,46 @@
+filters:
+  and:
+    - type == "cognition"
+properties:
+  file.name:
+    displayName: 认知
+  status:
+    displayName: 状态
+  updated:
+    displayName: 更新日期
+  sources:
+    displayName: 来源
+views:
+  - type: table
+    name: 当前认知
+    filters:
+      and:
+        - status == "current"
+        - file.inFolder("10-当前认知")
+    order:
+      - file.name
+      - updated
+      - sources
+    columnSize:
+      file.name: 267
+  - type: table
+    name: 待确认认知
+    filters:
+      and:
+        - status == "candidate"
+        - file.inFolder("30-待验证")
+    order:
+      - file.name
+      - updated
+      - sources
+  - type: table
+    name: 历史认知
+    filters:
+      or:
+        - status == "superseded"
+        - status == "rejected"
+    order:
+      - file.name
+      - status
+      - updated
+      - sources
